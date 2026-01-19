@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Real-Time Analysis Tool | Osama Gamil Habib</title>
+    <meta name="description" content="Real-time analysis tool project details and flow." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="brand"><a href="../index.html">OGH</a></div>
+        <nav class="navlinks">
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#projects">Back to Portfolio</a>
+          <h1>Real-Time Analysis Tool</h1>
+          <div class="project-meta">
+            <span>Role: Embedded Software Engineer</span>
+            <span>Stack: C++, Qt, Embedded Linux</span>
+            <span>Scope: Monitoring, Diagnostics, Reporting</span>
+          </div>
+          <p>
+            Live monitoring and diagnostics tool for capturing signals, decoding ECU data, and generating
+            actionable reports. Details are generalized to respect confidentiality.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div class="card reveal" data-reveal>
+            <h3>Project Flow</h3>
+            <p>
+              1) Signal capture from ECU and network sources. 2) Decoding and normalization layer. 3) Rule-based
+              analysis and alerting. 4) Visualization dashboards and trend views. 5) Report generation and export.
+              6) Field feedback and iteration.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Responsibilities</h3>
+            <p>
+              Implemented signal decoding, real-time charts, and export workflows. Tuned performance for low-latency
+              monitoring and collaborated with test teams to validate diagnostics scenarios.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Technical Highlights</h3>
+            <p>
+              Modular data adapters, rule engine for threshold detection, session recording for offline analysis,
+              and multi-threaded processing to keep UI responsive under load.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Testing and Quality</h3>
+            <p>
+              Used integration tests with recorded traces and system tests during ECU integration to verify accuracy
+              and repeatability of analysis outputs.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Osama Gamil Habib | Embedded Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../assets/main.js"></script>
+  </body>
+</html>

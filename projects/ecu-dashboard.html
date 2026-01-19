@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ECU Dashboard System | Osama Gamil Habib</title>
+    <meta name="description" content="ECU Dashboard System project details and flow." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="brand"><a href="../index.html">OGH</a></div>
+        <nav class="navlinks">
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#projects">Back to Portfolio</a>
+          <h1>ECU Dashboard System</h1>
+          <div class="project-meta">
+            <span>Role: Embedded Software Engineer</span>
+            <span>Stack: C++, Qt, Embedded Linux</span>
+            <span>Scope: Telemetry, Diagnostics, UI</span>
+          </div>
+          <p>
+            Cross-platform dashboard for embedded Linux and desktop platforms, designed to visualize ECU telemetry,
+            system health, and diagnostics. Details are generalized to respect confidentiality.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div class="card reveal" data-reveal>
+            <h3>Project Flow</h3>
+            <p>
+              1) Requirements capture and KPI definition. 2) Data ingestion and normalization layer. 3) UI
+              architecture in Qt with modular widgets. 4) Real-time rendering and alert rules. 5) Diagnostics views
+              and log playback. 6) Release packaging and user feedback loop.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Responsibilities</h3>
+            <p>
+              Designed UI modules, optimized rendering for real-time telemetry, and built data adapters for multiple
+              signal sources. Coordinated with system and test teams to validate dashboards against ECU behavior.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Technical Highlights</h3>
+            <p>
+              Multi-threaded data pipeline, interactive charts, diagnostics panels, and configuration profiles for
+              different ECU variants. Implemented consistent logging and traceability across UI events.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Testing and Quality</h3>
+            <p>
+              Verified data accuracy through integration testing and log replay. Collaborated with QA to reproduce
+              edge cases and ensure responsive UI performance on embedded hardware.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Osama Gamil Habib | Embedded Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../assets/main.js"></script>
+  </body>
+</html>

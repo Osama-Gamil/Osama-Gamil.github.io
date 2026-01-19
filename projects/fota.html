@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flashing Over-the-Air | Osama Gamil Habib</title>
+    <meta name="description" content="FOTA project details and flow." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container navbar">
+        <div class="brand"><a href="../index.html">OGH</a></div>
+        <nav class="navlinks">
+          <a href="../index.html#projects">Projects</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="project-hero">
+        <div class="container">
+          <a class="back-link" href="../index.html#projects">Back to Portfolio</a>
+          <h1>Flashing Over-the-Air (FOTA)</h1>
+          <div class="project-meta">
+            <span>Role: Embedded Software Engineer</span>
+            <span>Stack: MQTT, HTTP/HTTPS, Embedded ECUs</span>
+            <span>Scope: Secure Updates, Integration Testing</span>
+          </div>
+          <p>
+            Architecture and implementation support for secure remote ECU updates with end-to-end validation.
+            Details are generalized to respect confidentiality.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <div class="card reveal" data-reveal>
+            <h3>Project Flow</h3>
+            <p>
+              1) Update request and scheduling. 2) Manifest and metadata validation. 3) Secure cloud communication
+              over MQTT and HTTPS. 4) Package download and integrity checks. 5) Flashing and verification on ECU.
+              6) Rollback handling and status reporting.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Responsibilities</h3>
+            <p>
+              Collaborated on architecture definition, implemented secure communication paths, and supported system
+              integration. Worked closely with validation teams to verify update workflows.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Technical Highlights</h3>
+            <p>
+              Secure session handling, update metadata management, retry strategies, and audit logging to maintain
+              traceability across update stages.
+            </p>
+          </div>
+          <div class="card reveal" data-reveal>
+            <h3>Testing and Quality</h3>
+            <p>
+              Integration testing for update success and failure modes, verification of rollback scenarios, and
+              diagnostics of connectivity edge cases.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Osama Gamil Habib | Embedded Software Engineer</p>
+      </div>
+    </footer>
+
+    <script src="../assets/main.js"></script>
+  </body>
+</html>
